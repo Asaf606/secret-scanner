@@ -1,0 +1,7 @@
+- id: secret-scanner
+  name: secret-scanner
+  description: Detect API keys, tokens and passwords before they are committed.
+  entry: secret-scanner scan --fail-on medium
+  language: python
+  pass_filenames: true
+  stages: [pre-commit]
