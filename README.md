@@ -5,7 +5,7 @@
 **Find leaked API keys, tokens and passwords before they reach GitHub.**
 
 [![CI](https://github.com/Asaf606/secret-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/Asaf606/secret-scanner/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -57,7 +57,7 @@ cd secret-scanner
 pip install .
 ```
 
-Requires Python 3.9+ and git.
+Requires Python 3.10+ and git.
 
 ## Usage
 

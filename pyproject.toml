@@ -7,7 +7,7 @@ name = "secret-scanner"
 version = "1.0.0"
 description = "Find leaked API keys, tokens and passwords in your code and git history, and block them with a pre-commit hook."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Asaf606" }]
 keywords = ["security", "secrets", "git", "pre-commit", "devsecops", "api-key", "scanner"]
