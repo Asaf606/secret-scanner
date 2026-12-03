@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secret-scanner"
+version = "1.0.0"
+description = "Find leaked API keys, tokens and passwords in your code and git history, and block them with a pre-commit hook."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Asaf606" }]
+keywords = ["security", "secrets", "git", "pre-commit", "devsecops", "api-key", "scanner"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+secret-scanner = "secretscanner.cli:main"
+
+[tool.setuptools]
+packages = ["secretscanner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
